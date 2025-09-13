@@ -1,0 +1,23 @@
+
+.card{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.card-img-top{
+    border-radius: 10px;
+}
+#carouselExample{
+    border-radius: 10px;
+}
+.carousel-item>img{
+    height: 500px;
+} 
+p{
+    text-align: justify;
+}
+h1{
+    margin-top: 20px;
+    width: 300px;
+    background-color: aqua;
+    text-decoration: underline;
+}

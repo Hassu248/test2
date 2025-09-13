@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid" style="background-color: aqua;">
+    <a class="navbar-brand" href="#">Manu Bar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        <a class="nav-link" href="#">Order Now</a>
+         <a class="nav-link" href="./product.html">Product</a>
+        <a class="nav-link" href="./contact.html">Contact Us</a>
+       
+      </div>
+    </div>
+  </div>
+</nav>
+<center><table cellpadding="30px" style="margin-left: 20px; margin-top: 40px;">
+    <tr >
+        <th>Item Name</th>
+        <th>Price </th>
+        <th>Image</th>
+        <th>Quantity</th>
+        <th>Order Now</th>
+    </tr>
+    <tr>
+        <td>Fresh food</td>
+        <td>1000 plater</td>
+        <td><img src="./assets/images (1).jpg" alt="" width="50px" height="50px"></td>
+        <td>1 to 10</td>
+         <td><button style="width: 100px;height: 30px;border: 1px solid grey; border-radius: 5px;"  data-bs-toggle="modal" data-bs-target="#staticBackdrop" >Order</button></td>
+    </tr>
+     <tr>
+        <td>Fresh food</td>
+        <td>800 plater</td>
+        <td><img src="./assets/images (2).jpg" alt="" width="50px" height="50px"></td>
+        <td>1 to 10</td>
+          <td><button style="width: 100px;height: 30px;border: 1px solid grey; border-radius: 5px;"data-bs-toggle="modal" data-bs-target="#staticBackdrop" >Order</button></td>
+    </tr>
+     <tr>
+        <td>Fresh food</td>
+        <td>1000 plater</td>
+        <td><img src="./assets/images.jpg" alt="" width="50px" height="50px"></td>
+        <td>1 to 10</td>
+         <td><button style="width: 100px;height: 30px;border: 1px solid grey; border-radius: 5px;" data-bs-toggle="modal" data-bs-target="#staticBackdrop" >Order</button></td>
+    </tr>
+</table></center>
+
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+  aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Order Now</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" style="height: 200px;">
+        <center>
+          <table cellpadding="10">
+            <tr>
+              <td>Product Name</td>
+              <td><input type="Name"></td>
+            </tr>
+
+            <td>Quantity</td>
+            <td><input type="Number"></td>
+            <tr>
+              <td>Address</td>
+              <td><input type="text"></td>
+            </tr>
+          </table>
+        </center>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+<hr>
+<center>   &copy;2025|All Rights Reserved By Hasnain Amin</center>
+<!-- <img src="./assets/images (1).jpg" alt="" width="50px" height="50px"> -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>  
